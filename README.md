@@ -70,3 +70,4 @@ The complete Tableau Solo Strings download is several gigabytes, so confirm free
 Orchestral Tools and Tableau Solo Strings are trademarks of Orchestral Tools. Windows is a trademark of Microsoft Corporation. This page is an unofficial quick-start guide and is not affiliated with or endorsed by Orchestral Tools.
 
 <!-- m:3cf705e023 -->
+
